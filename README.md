@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hey there, I'm datriggerkz 👋
 
-<!--
-**datriggerkz/datriggerkz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Indonesia.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Quick intro
+
+- 📫 How to reach me: **@datriggerkz** on GitHub
+- 🎯 This year's goal: ship something every month
+- ☕ Powered by coffee and late-night commits
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=datriggerkz&layout=compact&langs_count=8&hide_border=true&theme=merko" alt="Top languages" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=datriggerkz&hide_border=true&theme=merko" alt="Commit streak" />
+
+<img src="https://img.shields.io/badge/WebAssembly-fb923c?style=for-the-badge&logoColor=white" alt="WebAssembly" /> <img src="https://img.shields.io/badge/Linux-fb923c?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Rust-fb923c?style=for-the-badge&logoColor=white" alt="Rust" />
+
+> Code is read far more often than it is written.
+
+<a href="https://github.com/datriggerkz"><img src="https://img.shields.io/badge/GitHub-@datriggerkz-fb923c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <img src="https://img.shields.io/github/followers/datriggerkz?label=Followers&style=social" alt="Followers" />
+
+<sub>Open to interesting conversations and collabs.</sub>
